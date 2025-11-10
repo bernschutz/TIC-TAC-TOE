@@ -1,0 +1,198 @@
+/* ---------- RESET ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+body, html {
+  height: 100%;
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ---------- FUNDAL ---------- */
+.bg-wrap {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e6e6e6 0%, #fdfdfd 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.pattern {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-image: radial-gradient(circle, #d0d0d0 1px, transparent 1px);
+  background-size: 50px 50px;
+  z-index: -1;
+}
+
+/* ---------- CARD ---------- */
+.card {
+  background: #e0e0e0; /* gri deschis */
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  padding: 32px;
+  max-width: 550px;
+  width: 100%;
+  text-align: center;
+}
+
+/* ---------- TITLURI ---------- */
+.title {
+  font-size: 2.5rem;
+  color: #333333;
+  margin-bottom: 18px;
+}
+
+.muted {
+  color: #666666;
+  margin-bottom: 28px;
+}
+
+/* ---------- BUTOANE ---------- */
+.btn {
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  background: #d6d6d6;
+  color: #333333;
+  margin: 6px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.08);
+}
+
+.btn:hover {
+  background: #c0c0c0;
+}
+
+.btn.primary {
+  background: #ffd6a5; 
+  color: #333;
+}
+
+.btn.primary:hover {
+  background: #ffc285;
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ---------- TOPBAR ---------- */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.playing-as {
+  font-size: 1rem;
+  color: #444444;
+}
+
+.player-mark {
+  display: inline-block;
+  margin-left: 8px;
+  font-size: 2rem;
+  font-weight: 900;
+  vertical-align: middle;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+/* X - galben pastel */
+.player-mark.val-x {
+  background: linear-gradient(135deg, #ffdd59, #ffe57f);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* O - verde pastel */
+.player-mark.val-o {
+  background: linear-gradient(135deg, #7ed957, #a6f584);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---------- LAYOUT ---------- */
+.layout {
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.left {
+  flex: 1 1 220px;
+}
+
+/* ---------- BOARD ---------- */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 16px;
+  justify-content: center;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  background: #f7f7f7;
+  border-radius: 16px;
+  border: 3px solid #c8c8c8;
+  font-size: 2.5rem;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.square:hover {
+  background: #eaeaea;
+}
+
+/* X galben pe tabla */
+.val-x { 
+  color: #ffdd59;
+}
+
+/* O verde pe tabla */
+.val-o { 
+  color: #7ed957;
+}
+
+/* Evidențiere câștig */
+.win {
+  background: #fff3b0 !important;
+  border-color: #ffdd59;
+}
+
+/* ---------- STATUS ---------- */
+.status {
+  margin-bottom: 20px;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #444444;
+}
+
+/* ---------- UNDO / REDO ---------- */
+.undo-redo {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+}
